@@ -61,8 +61,10 @@ step**.
 | **Front end** | Streamlit app: field sandbox with animation, R/T spectra, validation, theory |
 | **Validated against** | Fresnel, transfer matrix, exact Yee dispersion, cavity eigenmodes, energy invariant, Mie series |
 
-It is Project 2 of a semiconductor-engineering portfolio. Project 3 (computational
-lithography) uses this kind of rigorous field solver to check thin-mask approximations.
+It is part of a semiconductor-engineering portfolio together with the
+[Optical Diffraction Simulator](https://github.com/CommonCapital/Optical-Diffraction-Simulator) and the [Computational Lithography Simulator](https://github.com/CommonCapital/Computational-Lithography-Simulator).
+The lithography simulator uses a thin-mask approximation; a rigorous field solver like this one
+is the tool for checking where that approximation breaks down.
 
 ## Results at a glance
 

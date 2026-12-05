@@ -1,6 +1,6 @@
 # Technical report: a validated 2D TMz FDTD solver
 
-*Project 2 of the semiconductor-engineering portfolio. Every number below was measured
+*Part of a semiconductor-engineering portfolio ([FDTD Electromagnetic Solver](https://github.com/CommonCapital/FDTD-Electromagnetic-Solver)). Every number below was measured
 with the code in this repository on an Apple M1 (8 GB, 4 performance + 4 efficiency
 cores), Python 3.12, NumPy 2.5, Apple clang 21 with OpenMP. The raw data are in
 `results/`.*

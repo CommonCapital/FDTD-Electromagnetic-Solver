@@ -1,4 +1,4 @@
-# The manual's Project 2 benchmark: plane wave, n = 1 -> 1.5 interface.
+# The manual's FDTD acceptance benchmark: plane wave, n = 1 -> 1.5 interface.
 name: benchmark
 scenario: layered
 params:
