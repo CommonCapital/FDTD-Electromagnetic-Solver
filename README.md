@@ -6,7 +6,7 @@
 Yee scheme · convolutional PML · total-field/scattered-field plane waves ·
 C++17/pybind11/OpenMP core · interactive Streamlit front end**
 
-[![CI](REPO_URL_PLACEHOLDER/actions/workflows/ci.yml/badge.svg)](REPO_URL_PLACEHOLDER/actions/workflows/ci.yml)
+[![CI](https://github.com/CommonCapital/FDTD-Electromagnetic-Solver/actions/workflows/ci.yml/badge.svg)](https://github.com/CommonCapital/FDTD-Electromagnetic-Solver/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue)
 ![C++](https://img.shields.io/badge/C%2B%2B-17-00599C)
@@ -87,8 +87,8 @@ Requirements: Python ≥ 3.11, CMake ≥ 3.18 and a C++17 compiler. OpenMP is op
 (`brew install libomp` on macOS).
 
 ```bash
-git clone REPO_URL_PLACEHOLDER.git
-cd $(basename REPO_URL_PLACEHOLDER)
+git clone https://github.com/CommonCapital/FDTD-Electromagnetic-Solver.git
+cd FDTD-Electromagnetic-Solver
 python -m venv .venv && source .venv/bin/activate
 make install                 # pip install scikit-build-core pybind11 && pip install -e ".[dev]"
 python -m fdtd --info        # shows whether the C++/OpenMP back end was built

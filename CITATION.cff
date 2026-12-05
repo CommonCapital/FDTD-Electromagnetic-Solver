@@ -7,8 +7,8 @@ authors:
 version: 1.0.0
 date-released: 2026-12-05
 license: MIT
-repository-code: "REPO_URL_PLACEHOLDER"
-url: "REPO_URL_PLACEHOLDER"
+repository-code: "https://github.com/CommonCapital/FDTD-Electromagnetic-Solver"
+url: "https://github.com/CommonCapital/FDTD-Electromagnetic-Solver"
 keywords:
   - FDTD
   - computational electromagnetics

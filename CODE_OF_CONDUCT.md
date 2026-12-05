@@ -7,7 +7,7 @@ critique ideas and not people, and do not harass anyone. Harassment, personal
 attacks, and publishing others' private information are not tolerated.
 
 Report unacceptable behaviour to the maintainers privately through
-[GitHub's private reporting](REPO_URL_PLACEHOLDER/security/advisories/new) or by contacting the
+[GitHub's private reporting](https://github.com/CommonCapital/FDTD-Electromagnetic-Solver/security/advisories/new) or by contacting the
 repository owner, [CommonCapital](https://github.com/CommonCapital). Reports will be handled confidentially.
 Maintainers may remove, edit or reject contributions and may temporarily or
 permanently ban contributors who violate this code.

@@ -9,8 +9,8 @@ You need Python ≥ 3.11, CMake ≥ 3.18 and a C++17 compiler (Xcode command-lin
 GCC or MSVC). OpenMP is optional (`brew install libomp` on macOS).
 
 ```bash
-git clone REPO_URL_PLACEHOLDER.git
-cd $(basename REPO_URL_PLACEHOLDER)
+git clone https://github.com/CommonCapital/FDTD-Electromagnetic-Solver.git
+cd FDTD-Electromagnetic-Solver
 python -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install scikit-build-core pybind11
@@ -45,7 +45,7 @@ playwright install chromium && pytest -m e2e  # browser end-to-end tests
 
 ## Reporting bugs
 
-[Open an issue](REPO_URL_PLACEHOLDER/issues/new/choose) with the config or code that reproduces the
+[Open an issue](https://github.com/CommonCapital/FDTD-Electromagnetic-Solver/issues/new/choose) with the config or code that reproduces the
 problem, what you expected (ideally with a formula or reference), and what you got.
 
 By contributing you agree that your contributions are licensed under the MIT License

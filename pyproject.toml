@@ -28,11 +28,11 @@ dependencies = ["numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8", "pyyaml>=6", "p
                 "pillow>=10"]
 
 [project.urls]
-Homepage = "REPO_URL_PLACEHOLDER"
-Repository = "REPO_URL_PLACEHOLDER.git"
-Issues = "REPO_URL_PLACEHOLDER/issues"
-Changelog = "REPO_URL_PLACEHOLDER/blob/main/CHANGELOG.md"
-Documentation = "REPO_URL_PLACEHOLDER#readme"
+Homepage = "https://github.com/CommonCapital/FDTD-Electromagnetic-Solver"
+Repository = "https://github.com/CommonCapital/FDTD-Electromagnetic-Solver.git"
+Issues = "https://github.com/CommonCapital/FDTD-Electromagnetic-Solver/issues"
+Changelog = "https://github.com/CommonCapital/FDTD-Electromagnetic-Solver/blob/main/CHANGELOG.md"
+Documentation = "https://github.com/CommonCapital/FDTD-Electromagnetic-Solver#readme"
 
 [project.optional-dependencies]
 app = ["streamlit>=1.40"]
