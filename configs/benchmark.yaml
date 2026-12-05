@@ -1,0 +1,11 @@
+# The manual's Project 2 benchmark: plane wave, n = 1 -> 1.5 interface.
+name: benchmark
+scenario: layered
+params:
+  wavelength0: 1.0e-6   # centre vacuum wavelength [m]
+  n_in: 1.0
+  n_out: 1.5
+  dx: 25.0e-9           # 40 cells per wavelength
+  courant: 0.9
+  nx: 400
+  ny: 200               # 2D grid, periodic in y (plane wave)

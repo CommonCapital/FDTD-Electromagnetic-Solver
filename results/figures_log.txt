@@ -1,0 +1,60 @@
+Yee cell diagram
+Traceback (most recent call last):
+  File "/Users/alisultanomariv/Documents/Physics_projects/02_fdtd_solver/docs/make_figures.py", line 317, in <module>
+    main()
+  File "/Users/alisultanomariv/Documents/Physics_projects/02_fdtd_solver/docs/make_figures.py", line 299, in main
+    yee_cell()
+  File "/Users/alisultanomariv/Documents/Physics_projects/02_fdtd_solver/docs/make_figures.py", line 278, in yee_cell
+    fig.savefig(IMG / "yee_cell.png", dpi=140)
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/figure.py", line 3515, in savefig
+    self.canvas.print_figure(fname, **kwargs)
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/backend_bases.py", line 2257, in print_figure
+    self.figure.draw(renderer)
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/artist.py", line 94, in draw_wrapper
+    result = draw(artist, renderer, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/artist.py", line 71, in draw_wrapper
+    return draw(artist, renderer)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/figure.py", line 3282, in draw
+    mimage._draw_list_compositing_images(
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/image.py", line 133, in _draw_list_compositing_images
+    a.draw(renderer)
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/artist.py", line 71, in draw_wrapper
+    return draw(artist, renderer)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/axes/_base.py", line 3372, in draw
+    mimage._draw_list_compositing_images(
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/image.py", line 133, in _draw_list_compositing_images
+    a.draw(renderer)
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/artist.py", line 71, in draw_wrapper
+    return draw(artist, renderer)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/text.py", line 853, in draw
+    bbox, info, _ = self._get_layout(renderer)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/text.py", line 479, in _get_layout
+    w, h, d = _get_text_metrics_with_cache(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/text.py", line 59, in _get_text_metrics_with_cache
+    return get_text_metrics(text, fontprop.copy(), ismath, dpi)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/text.py", line 125, in _text_metrics
+    return local_renderer.get_text_width_height_descent(text, fontprop, ismath)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/backends/backend_agg.py", line 259, in get_text_width_height_descent
+    parse = self.mathtext_parser.parse(s, self.dpi, prop)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/mathtext.py", line 86, in parse
+    return self._parse_cached(s, dpi, prop, antialiased, load_glyph_flags)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/mathtext.py", line 100, in _parse_cached
+    box = self._parser.parse(s, fontset, fontsize, dpi)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alisultanomariv/Documents/Physics_projects/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py", line 2350, in parse
+    raise ValueError("\n" + err.explain(0)) from None
+ValueError: 
+H_x^{\,n+\frac12}(i,j+\frac12)
+              ^
+ParseSyntaxException: Expected \frac{num}{den}, found '12'  (at char 14), (line:1, col:15)
+exit 1

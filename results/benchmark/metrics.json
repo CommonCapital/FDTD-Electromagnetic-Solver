@@ -1,0 +1,50 @@
+{
+  "metrics": {
+    "max_abs_err_R": 0.0015719850835708565,
+    "max_abs_err_T": 0.0015795851774281777,
+    "max_abs_R_plus_T_minus_1": 1.1473070776979455e-05,
+    "steps": 2300,
+    "wall_time_s": 1.3874585419998766,
+    "nx": 400,
+    "ny": 200,
+    "dt": 5.306972257686789e-17,
+    "backend": "cpp",
+    "cells_per_wavelength": 40.0,
+    "courant": 0.9,
+    "Ez_final_max": 5.004433431537367e-13
+  },
+  "metadata": {
+    "timestamp_utc": "2026-12-05T14:23:43+00:00",
+    "git_commit": "unversioned",
+    "config": {
+      "name": "benchmark",
+      "scenario": "layered",
+      "params": {
+        "wavelength0": 1e-06,
+        "n_in": 1.0,
+        "n_out": 1.5,
+        "dx": 2.5e-08,
+        "courant": 0.9,
+        "nx": 400,
+        "ny": 200
+      }
+    },
+    "versions": {
+      "python": "3.12.0",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    },
+    "cpp_backend": {
+      "available": true,
+      "openmp": true,
+      "threads": 8
+    },
+    "hardware": {
+      "platform": "macOS-26.6.2-arm64-arm-64bit",
+      "machine": "arm64",
+      "processor": "arm",
+      "cpu_count": 8
+    }
+  }
+}

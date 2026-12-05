@@ -1,0 +1,8 @@
+# Quarter-wave anti-reflection coating on glass: n_c = sqrt(1.5), d = lambda0 / (4 n_c).
+name: antireflection
+scenario: layered
+params:
+  layers: [[1.224744871, 204.124e-9]]
+  n_in: 1.0
+  n_out: 1.5
+  dx: 12.5e-9

@@ -1,0 +1,38 @@
+{
+  "metrics": {
+    "rel_l2": 0.0072175887549966984,
+    "steps": 1800,
+    "wall_time_s": 0.29680358299992804
+  },
+  "metadata": {
+    "timestamp_utc": "2026-12-05T14:23:52+00:00",
+    "git_commit": "unversioned",
+    "config": {
+      "name": "mie",
+      "scenario": "mie",
+      "params": {
+        "radius": 5e-07,
+        "n_cyl": 1.5,
+        "wavelength": 1e-06,
+        "dx": 2.5e-08
+      }
+    },
+    "versions": {
+      "python": "3.12.0",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    },
+    "cpp_backend": {
+      "available": true,
+      "openmp": true,
+      "threads": 8
+    },
+    "hardware": {
+      "platform": "macOS-26.6.2-arm64-arm-64bit",
+      "machine": "arm64",
+      "processor": "arm",
+      "cpu_count": 8
+    }
+  }
+}

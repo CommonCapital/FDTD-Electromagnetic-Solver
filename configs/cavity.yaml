@@ -1,0 +1,4 @@
+# PEC cavity 1.0 um x 0.75 um: ring-down eigenfrequencies.
+name: cavity
+scenario: cavity
+params: {nx: 41, ny: 31, dx: 25.0e-9, steps: 20000, n_modes: 4}

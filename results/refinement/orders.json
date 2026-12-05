@@ -1,0 +1,46 @@
+{
+  "orders": {
+    "interface_R_err": [
+      2.0285963781143366,
+      2.0400878220779988,
+      1.887316535276857
+    ],
+    "slab_R_err": [
+      2.0106095042479186,
+      2.0096335923965536,
+      2.003177446927922
+    ],
+    "speed_err_vs_c": [
+      2.0205563179990915,
+      2.0125051748149496,
+      1.9630472242998789
+    ],
+    "mie_rel_l2": [
+      2.068052772215093,
+      1.9288951006666872,
+      1.8218846698043585
+    ]
+  },
+  "metadata": {
+    "timestamp_utc": "2026-12-05T14:28:38+00:00",
+    "git_commit": "unversioned",
+    "config": null,
+    "versions": {
+      "python": "3.12.0",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    },
+    "cpp_backend": {
+      "available": true,
+      "openmp": true,
+      "threads": 8
+    },
+    "hardware": {
+      "platform": "macOS-26.6.2-arm64-arm-64bit",
+      "machine": "arm64",
+      "processor": "arm",
+      "cpu_count": 8
+    }
+  }
+}

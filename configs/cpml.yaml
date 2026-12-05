@@ -1,0 +1,8 @@
+# CPML reflection vs incidence angle and wavelength (12 cells, Roden-Gedney grading).
+name: cpml
+scenario: boundary
+params:
+  kind: cpml
+  thickness: 12
+  interior: 80
+  steps: 700

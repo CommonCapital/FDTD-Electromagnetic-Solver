@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "FDTD Electromagnetic Solver: a validated 2D TMz finite-difference time-domain code with CPML and a C++/pybind11 core"
+type: software
+authors:
+  - name: "CommonCapital"
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "REPO_URL_PLACEHOLDER"
+url: "REPO_URL_PLACEHOLDER"
+keywords:
+  - FDTD
+  - computational electromagnetics
+  - perfectly matched layer
+  - Yee scheme
+  - Mie scattering
+  - pybind11
+abstract: >-
+  A tested Python/C++ library and interactive Streamlit app that solves Maxwell's
+  equations in two dimensions (TMz) with the Yee finite-difference time-domain
+  scheme, convolutional PML absorbing boundaries and total-field/scattered-field
+  plane-wave injection. Results are validated against Fresnel and transfer-matrix
+  reflectance, exact discrete dispersion and cavity eigenfrequencies, the discrete
+  energy invariant and the Mie series for a dielectric cylinder.

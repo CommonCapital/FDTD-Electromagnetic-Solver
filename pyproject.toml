@@ -1,0 +1,71 @@
+[build-system]
+requires = ["scikit-build-core>=0.10", "pybind11>=2.12"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "fdtd-tmz"
+version = "1.0.0"
+description = "2D TMz FDTD electromagnetic solver with CPML, TFSF plane waves and a C++/pybind11 core, validated against analytic solutions"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "CommonCapital" }]
+requires-python = ">=3.11"
+keywords = ["fdtd", "electromagnetics", "maxwell", "pml", "cpml", "yee", "photonics",
+            "computational-physics", "pybind11"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: C++",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = ["numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8", "pyyaml>=6", "pandas>=2",
+                "pillow>=10"]
+
+[project.urls]
+Homepage = "REPO_URL_PLACEHOLDER"
+Repository = "REPO_URL_PLACEHOLDER.git"
+Issues = "REPO_URL_PLACEHOLDER/issues"
+Changelog = "REPO_URL_PLACEHOLDER/blob/main/CHANGELOG.md"
+Documentation = "REPO_URL_PLACEHOLDER#readme"
+
+[project.optional-dependencies]
+app = ["streamlit>=1.40"]
+dev = ["pytest>=8", "ruff>=0.6", "jupyter", "nbconvert", "ipykernel", "streamlit>=1.40",
+       "pytest-playwright>=0.5"]
+
+[project.scripts]
+fdtd = "fdtd.cli:main"
+
+[tool.scikit-build]
+minimum-version = "0.10"
+cmake.version = ">=3.18"
+build-dir = "build/{wheel_tag}"
+wheel.packages = ["fdtd"]
+sdist.exclude = ["results/", "docs/images/", "tests/e2e/artifacts/", "build/"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "e2e: browser end-to-end tests of the Streamlit front end (need Playwright + a browser)",
+    "slow: longer physics runs (still well under a minute each)",
+]
+addopts = "-m 'not e2e'"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["notebooks", "build"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "NPY"]
+ignore = ["E731", "E741"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B"]
+"experiments/*" = ["E402"]

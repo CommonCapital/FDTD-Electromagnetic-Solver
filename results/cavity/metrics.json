@@ -1,0 +1,38 @@
+{
+  "metrics": {
+    "max_rel_err_vs_discrete": 7.228797115343966e-07,
+    "max_rel_err_vs_continuous": 0.0008875971372738212
+  },
+  "metadata": {
+    "timestamp_utc": "2026-12-05T14:24:07+00:00",
+    "git_commit": "unversioned",
+    "config": {
+      "name": "cavity",
+      "scenario": "cavity",
+      "params": {
+        "nx": 41,
+        "ny": 31,
+        "dx": 2.5e-08,
+        "steps": 20000,
+        "n_modes": 4
+      }
+    },
+    "versions": {
+      "python": "3.12.0",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    },
+    "cpp_backend": {
+      "available": true,
+      "openmp": true,
+      "threads": 8
+    },
+    "hardware": {
+      "platform": "macOS-26.6.2-arm64-arm-64bit",
+      "machine": "arm64",
+      "processor": "arm",
+      "cpu_count": 8
+    }
+  }
+}

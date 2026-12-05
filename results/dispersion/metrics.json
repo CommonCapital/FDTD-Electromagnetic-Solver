@@ -1,0 +1,41 @@
+{
+  "metrics": {
+    "max_rel_err_vs_c_1d": 0.00041637717740627966,
+    "max_rel_err_vs_yee_1d": 9.87055346013399e-07,
+    "max_rel_err_vs_yee_2d": 0.00016093463551347664,
+    "anisotropy_2d": 0.008640337278304742
+  },
+  "metadata": {
+    "timestamp_utc": "2026-12-05T14:23:54+00:00",
+    "git_commit": "unversioned",
+    "config": {
+      "name": "dispersion",
+      "scenario": "dispersion",
+      "params": {
+        "1d": {
+          "dx": 2.5e-08
+        },
+        "2d": {
+          "cells_per_wavelength": 10
+        }
+      }
+    },
+    "versions": {
+      "python": "3.12.0",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    },
+    "cpp_backend": {
+      "available": true,
+      "openmp": true,
+      "threads": 8
+    },
+    "hardware": {
+      "platform": "macOS-26.6.2-arm64-arm-64bit",
+      "machine": "arm64",
+      "processor": "arm",
+      "cpu_count": 8
+    }
+  }
+}

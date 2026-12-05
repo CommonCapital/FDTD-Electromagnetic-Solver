@@ -1,0 +1,6 @@
+# Numerical dispersion: 1D phase velocity at 40 cells/lambda, 2D anisotropy at 10 cells/lambda.
+name: dispersion
+scenario: dispersion
+params:
+  1d: {dx: 25.0e-9}
+  2d: {cells_per_wavelength: 10}

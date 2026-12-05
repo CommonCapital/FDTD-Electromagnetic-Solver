@@ -1,0 +1,8 @@
+# TFSF plane wave on a dielectric cylinder (n = 1.5, r = 500 nm) vs the Mie series.
+name: mie
+scenario: mie
+params:
+  radius: 0.5e-6
+  n_cyl: 1.5
+  wavelength: 1.0e-6
+  dx: 25.0e-9

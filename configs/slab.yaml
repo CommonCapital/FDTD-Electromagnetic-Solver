@@ -1,0 +1,8 @@
+# Fabry-Perot slab: n = 2, 300 nm thick, in vacuum (compared with the transfer matrix).
+name: slab
+scenario: layered
+params:
+  layers: [[2.0, 300.0e-9]]
+  n_in: 1.0
+  n_out: 1.0
+  dx: 12.5e-9

@@ -1,0 +1,5 @@
+{'n': 100, 'cells': 10000, 'numpy': 55.2, 'cpp_1t': 326.8, 'cpp_2t': 328.2, 'cpp_4t': 311.3, 'cpp_8t': 320.1, 'speedup_cpp_1t': 5.9, 'speedup_cpp_best': 5.9}
+{'n': 200, 'cells': 40000, 'numpy': 63.8, 'cpp_1t': 411.3, 'cpp_2t': 417.8, 'cpp_4t': 431.2, 'cpp_8t': 279.9, 'speedup_cpp_1t': 6.4, 'speedup_cpp_best': 6.8}
+{'n': 400, 'cells': 160000, 'numpy': 53.8, 'cpp_1t': 411.1, 'cpp_2t': 563.4, 'cpp_4t': 662.7, 'cpp_8t': 572.7, 'speedup_cpp_1t': 7.6, 'speedup_cpp_best': 12.3}
+{'n': 800, 'cells': 640000, 'numpy': 44.1, 'cpp_1t': 347.3, 'cpp_2t': 382.7, 'cpp_4t': 374.7, 'cpp_8t': 342.9, 'speedup_cpp_1t': 7.9, 'speedup_cpp_best': 8.7}
+{'n': 1600, 'cells': 2560000, 'numpy': 31.3, 'cpp_1t': 334.6, 'cpp_2t': 341.3, 'cpp_4t': 345.4, 'cpp_8t': 352.7, 'speedup_cpp_1t': 10.7, 'speedup_cpp_best': 11.3}
